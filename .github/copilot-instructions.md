@@ -14,7 +14,7 @@ This is a modern TypeScript template for creating Node.js 18+ libraries and CLI 
 
 ### Build & Development Tools
 
-- **tsup**: Fast TypeScript bundler
+- **tsdown**: Fast TypeScript bundler
 - **tsx**: TypeScript execution engine
 - **@types/node**: Node.js type definitions
 
@@ -42,7 +42,7 @@ your-package/
 ├── .vscode/              # VS Code settings
 ├── package.json          # Package configuration
 ├── tsconfig.json         # TypeScript configuration
-├── tsup.config.ts        # Build configuration
+├── tsdown.config.ts      # Build configuration
 ├── vitest.config.ts      # Test configuration
 ├── biome.jsonc           # Linting/formatting configuration
 └── .nvmrc               # Node.js version specification
@@ -66,7 +66,7 @@ your-package/
 - **Source Maps**: Enabled for debugging
 - **Declaration Files**: Generated for library consumers
 
-### Build Configuration (tsup.config.ts)
+### Build Configuration (tsdown.config.ts)
 
 - **Dual Output**: ESM (.js) and CommonJS (.cjs) formats
 - **Target**: Node.js 18+ optimization
@@ -86,7 +86,7 @@ your-package/
 
 ### Development
 
-- `npm run build` - Build the project using tsup
+- `npm run build` - Build the project using tsdown
 - `npm run clean` - Remove dist directory
 - `npm run init` - Initialize project (install, build, link)
 
