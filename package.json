@@ -43,9 +43,9 @@
 		"clean": "rm -rf dist",
 		"build": "tsdown",
 		"link": "mkdir -p node_modules && ln -sfn ../ node_modules/project1",
-		"test": "vitest run",
-		"test:run": "vitest run",
-		"test:watch": "vitest --watch",
+		"test": "tsx --test test/**/*.test.ts",
+		"test:run": "tsx --test test/**/*.test.ts",
+		"test:watch": "tsx --test --watch test/**/*.test.ts",
 		"format": "oxfmt",
 		"lint": "oxlint",
 		"check": "oxfmt && oxlint --fix",
@@ -56,11 +56,10 @@
 		"security": "trivy fs --skip-dirs node_modules,cdk.out . && trivy config --skip-dirs node_modules,cdk.out ."
 	},
 	"devDependencies": {
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.12",
 		"tsdown": "^0.23.11",
-		"tsx": "^4.23.15",
-		"typescript": "^7.0.2",
-		"vitest": "^5.1.1"
+		"tsx": "^4.23.16",
+		"typescript": "^7.1.2"
 	},
 	"engines": {
 		"node": ">=18"

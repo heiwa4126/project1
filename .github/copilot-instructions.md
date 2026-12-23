@@ -20,7 +20,7 @@ This is a modern TypeScript template for creating Node.js 18+ libraries and CLI 
 
 ### Testing & Quality Assurance
 
-- **Vitest**: Fast unit testing framework
+- **node:test**: Built-in Node.js test runner
 - **Biome**: Fast linter and formatter (replaces ESLint + Prettier)
 
 ## Project Structure
@@ -32,7 +32,7 @@ your-package/
 │   ├── main.ts           # CLI entry point (optional)
 │   └── ...               # Your modules
 ├── test/
-│   └── *.test.ts         # Vitest test files
+│   └── *.test.ts         # node:test test files
 ├── example/
 │   ├── example.ts        # TypeScript example
 │   ├── example.mjs       # ESM example
@@ -43,7 +43,6 @@ your-package/
 ├── package.json          # Package configuration
 ├── tsconfig.json         # TypeScript configuration
 ├── tsdown.config.ts      # Build configuration
-├── vitest.config.ts      # Test configuration
 ├── biome.jsonc           # Linting/formatting configuration
 └── .nvmrc               # Node.js version specification
 ```
@@ -92,8 +91,8 @@ your-package/
 
 ### Testing
 
-- `npm test` / `npm run test:run` - Run tests once
-- `npm run test:watch` - Run tests in watch mode
+- `npm test` / `npm run test:run` - Run tests once with `node:test` via tsx
+- `npm run test:watch` - Run tests in watch mode with `node:test` via tsx
 
 ### Code Quality
 
@@ -128,7 +127,7 @@ your-package/
 
 - Biome automatically formats and lints code
 - TypeScript compiler provides strict type checking
-- Vitest ensures test coverage
+- `node:test` verifies test behavior
 - Security scanning with Trivy
 
 ### Publishing
@@ -150,7 +149,7 @@ When working on this project, please:
 
 ### Testing
 
-- Write Vitest tests for all new functionality
+- Write `node:test` tests for all new functionality
 - Use descriptive test names and organize with `describe` blocks
 - Test both ESM and CommonJS compatibility when applicable
 
